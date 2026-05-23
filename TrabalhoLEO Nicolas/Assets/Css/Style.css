@@ -1,0 +1,62 @@
+
+body{
+    background-color: #ffffff;
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url('../Img/muito-bonito_1203-2633.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.logo img{
+    width: 300px;
+    height: 300px;
+    justify-content: flex-start;
+    padding-bottom: 400px;
+}
+.contato{
+    background-color:rgba(0, 0, 0, 0.8);
+    width: 500px;
+    height: 600px;
+    border-radius: 20px;
+}
+.contato h1{
+    text-align: center;
+}
+.contato p{
+    padding: 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.informacao{
+    background-color:rgba(0, 0, 0, 0.8);
+    width: 500px;
+    height: 600px;
+    border-radius: 20px;
+    Text-align: justify;
+}
+.informacao h1{
+    text-align: center;
+}
+.informacao p{
+    padding: 30px;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 97vh;
+}
+.cadastro{
+    background-color:rgba(255, 255, 255, 0.8);
+    width: auto;
+    height: 400px;
+    border-radius: 20px;
+    text-align: center;
+    color: #000000;
+    font-size: 50px;
+}
+.formulario{
+    background-color:rgb(255, 255, 255);
+}
